@@ -65,7 +65,7 @@ Abre la app, entra a **Code** y empieza una sesión nueva con la misma carpeta; 
 | `ENTREVISTA.md` | El guion de la entrevista inicial. Se usa una vez. |
 | `TEMARIO.md` | La lista de temas por aprender, con casillas que se van marcando. |
 | `temas/` | Un documento por tema del temario. |
-| `mi-forma-de-trabajar/` | Lo que Claude sabe de ti: a qué te dedicas, cómo quieres que te hable y las correcciones que le has hecho. Se llena en la entrevista. |
+| `mi-forma-de-trabajar/` | Lo que Claude sabe de ti: a qué te dedicas, cómo quieres que te hable y las correcciones que le has hecho. Se llena en la entrevista. Si tienes un editor de texto, la entrevista pasa lo de ti y cómo hablarte a `.claude/rules/` (el tema 7 explica por qué); tus correcciones se quedan siempre aquí. |
 
 Todo es tuyo: puedes cambiar cualquier archivo. Tu trabajo también va aquí, en las carpetas que quieras crear (o que le pidas a Claude que cree).
 

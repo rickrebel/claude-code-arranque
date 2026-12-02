@@ -14,7 +14,7 @@ Se comprobó en una laptop con Windows el 2026-12-02 que la pestaña Code carga 
 
 **Cómo hacerlo sin consola.** La pestaña Code no deja editar a mano nada dentro de una carpeta `.claude`. Dos salidas:
 
-- Pedírselo a Claude, que sí puede crear y editar esos archivos (comprobado): «Copia mis reglas de escritura de `mi-forma-de-trabajar/` a mi `CLAUDE.md` global, y quítalas de esta carpeta para que no estén dos veces».
+- Pedírselo a Claude, que sí puede crear y editar esos archivos (comprobado): «Copia mis reglas de escritura de mi forma de trabajar (en `mi-forma-de-trabajar/` o en `.claude/rules/`, según dónde estén) a mi `CLAUDE.md` global, y quítalas de esta carpeta para que no estén dos veces».
 - Abrir el archivo con un editor de texto (tema 7).
 
 **Dos cuidados.** Primero, si una instrucción global y una de la carpeta se contradicen, Claude puede seguir cualquiera de las dos; no gana automáticamente la más cercana. Segundo, lo global vive solo en tu computadora: no viaja a la web, ni a Cowork, ni a otra computadora.

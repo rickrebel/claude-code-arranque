@@ -8,7 +8,7 @@ Cada sesión con Claude empieza en blanco: no recuerda lo que hablaron ayer. Par
 
 El nombre termina en `.md` porque está escrito en Markdown: texto normal con unas pocas marcas sencillas, como `#` al inicio de una línea para un título o `-` para una lista. No necesitas saber más que eso.
 
-En este paquete, el `CLAUDE.md` está en la raíz de tu carpeta. Trae las instrucciones de arranque (cómo hablarte, el temario) y, además, apunta a la carpeta `mi-forma-de-trabajar/`. Ahí vive lo tuyo: lo que contaste en la entrevista inicial y lo que vayas agregando.
+En este paquete, el `CLAUDE.md` está en la raíz de tu carpeta. Trae las instrucciones de arranque (cómo hablarte, el temario) y, además, apunta a la carpeta `mi-forma-de-trabajar/`. Ahí vive lo tuyo: lo que contaste en la entrevista inicial y lo que vayas agregando. Si en la entrevista dijiste que tienes un editor de texto, `sobre-mi.md` y `como-hablarme.md` quedaron en `.claude/rules/` (tema 7), y en `mi-forma-de-trabajar/` queda tu archivo de correcciones, que siempre vive ahí.
 
 ## Cómo se carga
 

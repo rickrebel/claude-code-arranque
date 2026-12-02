@@ -20,7 +20,7 @@ Sin git ya tienes el botón «Deshacer» que viste en el tema 1: debajo de cada 
 
 ## Cómo instalar git
 
-**En Windows**, descarga Git for Windows desde https://git-scm.com/downloads/win y ejecuta el instalador. Ricardo, quien preparó este paquete, lo instaló en la laptop de prueba y dice que es fácil. Si alguna pantalla del instalador te hace dudar, descríbesela a Claude o mándale una captura. Si la app de Claude estaba abierta mientras lo instalabas, ciérrala por completo y vuelve a abrirla, para que lo encuentre.
+**En Windows**, descarga Git for Windows desde https://git-scm.com/install/windows y ejecuta el instalador. Ricardo, quien preparó este paquete, lo instaló en la laptop de prueba y dice que es fácil. Si alguna pantalla del instalador te hace dudar, descríbesela a Claude o mándale una captura. Si la app de Claude estaba abierta mientras lo instalabas, ciérrala por completo y vuelve a abrirla, para que lo encuentre.
 
 **En macOS**, Apple incluye git en sus herramientas para desarrolladores (Command Line Tools). Lo más sencillo es pedirle a Claude: «Revisa si tengo git instalado; si no, ayúdame a instalarlo». Lo usual es que macOS abra una ventana ofreciendo instalar esas herramientas y que aceptes. Esto no lo comprobamos en la prueba de este paquete, que fue en Windows.
 
@@ -30,7 +30,7 @@ Si ya hiciste tu primer commit en la entrevista inicial, tu carpeta ya es reposi
 
 > «Convierte esta carpeta en un repositorio de git y guarda una primera versión con un mensaje que diga qué contiene. Explícame en pocas palabras qué hiciste».
 
-La carpeta de este paquete, si la bajaste como ZIP y no hiciste el commit en la entrevista, todavía no es repositorio; por eso el primer paso es convertirla. Claude puede preguntarte un nombre y un correo: git los anota en cada versión como autor.
+La carpeta de este paquete, si la bajaste como ZIP y no hiciste el commit en la entrevista, todavía no es repositorio; por eso el primer paso es convertirla. Claude puede preguntarte un nombre y un correo: git los anota en cada versión como autor. Se configuran una sola vez para toda tu computadora, no solo para esta carpeta; si ya lo hiciste en la entrevista, no te los volverá a pedir.
 
 Luego pide un cambio cualquiera («agrega una línea a prueba.md») y abre el panel **«Cambios»**: ahora te muestra qué cambió desde la última versión guardada. Según la documentación, puedes abrir la comparación también haciendo clic en los conteos (como `+12 -1`) de la tarjeta «Cambios» del panel de detalles, y comentar una línea pasando el cursor sobre ella y pulsando el **+** que aparece junto a su número; para mandar todos tus comentarios juntos, **Ctrl+Enter** en Windows o **Cmd+Enter** en macOS. Claude lee tus comentarios y hace los ajustes.
 
@@ -59,7 +59,7 @@ Si lo quieres: crea una cuenta en GitHub, crea ahí un repositorio **privado** (
 
 - Puntos de restauración y por qué no sustituyen a git: https://code.claude.com/docs/en/checkpointing
 - Panel de cambios y comentarios en la app de escritorio: https://code.claude.com/docs/en/desktop#review-changes-with-diff-view
-- Git for Windows: https://git-scm.com/downloads/win
+- Git for Windows: https://git-scm.com/install/windows
 - Instalar git en macOS: https://git-scm.com/install/mac
 - Crear una cuenta en GitHub: https://docs.github.com/es/get-started/start-your-journey/creating-an-account-on-github
 - Crear un repositorio en GitHub: https://docs.github.com/es/repositories/creating-and-managing-repositories/creating-a-new-repository

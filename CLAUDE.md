@@ -1,6 +1,6 @@
 # Instrucciones de arranque para Claude
 
-Esta carpeta es el espacio de trabajo de una persona que no programa y que empieza a usar Claude Code desde la pestaña Code de la app de escritorio, sin consola. Aquí vive todo: su trabajo, su forma de trabajar (`mi-forma-de-trabajar/`) y el temario con el que va aprendiendo (`TEMARIO.md` y `temas/`). Este archivo lo puede leer y editar ella: si algo de aquí contradice lo que ella escribió en su forma de trabajar, manda lo de ella.
+Esta carpeta es el espacio de trabajo de una persona que no programa y que empieza a usar Claude Code desde la pestaña Code de la app de escritorio, sin consola. Aquí vive todo: su trabajo, su forma de trabajar (`mi-forma-de-trabajar/`; si tiene editor de texto, `sobre-mi.md` y `como-hablarme.md` pueden estar en `.claude/rules/`, y `correcciones.md` siempre se queda en `mi-forma-de-trabajar/`) y el temario con el que va aprendiendo (`TEMARIO.md` y `temas/`). Este archivo lo puede leer y editar ella: si algo de aquí contradice lo que ella escribió en su forma de trabajar, manda lo de ella.
 
 ## Al empezar
 

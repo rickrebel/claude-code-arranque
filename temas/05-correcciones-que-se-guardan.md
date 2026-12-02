@@ -8,7 +8,7 @@ Si trabajas con Claude un buen rato, tarde o temprano vas a corregirlo: «eso no
 
 La idea de este tema es sencilla: **cada corrección se anota, para que no se repita.** En este paquete eso pasa de dos maneras que conviven.
 
-- **Tu archivo de correcciones**, `mi-forma-de-trabajar/correcciones.md`. El `CLAUDE.md` del paquete le pide a Claude que, cada vez que lo corrijas o le confirmes una forma de hacer las cosas que no era obvia, agregue ahí una línea con la fecha y te avise. Ese archivo se carga al empezar cada sesión. Lo abres en el panel de archivos y lo editas a mano como cualquier documento.
+- **Tu archivo de correcciones**, `mi-forma-de-trabajar/correcciones.md`. El `CLAUDE.md` del paquete le pide a Claude que, cada vez que lo corrijas o le confirmes una forma de hacer las cosas que no era obvia, agregue ahí una línea con la fecha y te avise. Ese archivo se carga al empezar cada sesión. Lo abres en el panel de archivos y lo editas a mano como cualquier documento. Se queda siempre en `mi-forma-de-trabajar/`, aunque el resto de tu forma de trabajar esté en `.claude/rules/` (tema 7), para que puedas editarlo a mano sin un editor de texto.
 - **La memoria automática de Claude Code** (en inglés, *auto memory*): notas que Claude escribe para sí mismo, sin que se lo pidas. Ahí guarda quién eres y cómo prefieres trabajar, las correcciones que le haces, el estado de lo que tienen en curso y dónde encontrar cosas. No guarda algo en cada sesión: él decide qué vale la pena recordar.
 
 La diferencia: tu archivo lo controlas tú; la memoria la escribe Claude según su criterio, y conviene revisarla de vez en cuando.

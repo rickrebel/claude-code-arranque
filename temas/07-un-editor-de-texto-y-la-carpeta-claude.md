@@ -15,11 +15,11 @@ Existe además la carpeta `.claude` de tu usuario (en Windows, `C:\Users\<tu-usu
 
 ## Por qué el panel la muestra pero no la deja editar
 
-Lo comprobamos en una laptop con Windows: el panel de archivos muestra la carpeta `.claude`, pero si intentas editar a mano cualquiera de sus archivos aparece «Este archivo no se puede editar aquí». Lo que está fuera de `.claude`, incluido el `CLAUDE.md` de la raíz, sí se edita. La app no explica el motivo y no hay ajuste documentado que lo cambie. Por eso este paquete guarda tu forma de trabajar, por omisión, en `mi-forma-de-trabajar/`, que sí editas en el panel.
+Lo comprobamos en una laptop con Windows: el panel de archivos muestra la carpeta `.claude`, pero al intentar editar a mano el `SKILL.md` de un skill (tema 6) apareció «Este archivo no se puede editar aquí». La documentación nombra además `.claude/settings.json` y `.mcp.json` como archivos que el panel solo muestra; no probamos uno por uno los demás archivos de `.claude`, así que cuenta con que tampoco se dejen editar. Lo que está fuera de `.claude`, incluido el `CLAUDE.md` de la raíz, sí se edita. La app no explica el motivo y no hay ajuste documentado que lo cambie. Por eso, si no tienes un editor de texto, este paquete guarda tu forma de trabajar en `mi-forma-de-trabajar/`, que sí editas en el panel.
 
 ## Las tres salidas para editar lo que está en `.claude`
 
-**1. Pedírselo a Claude.** No requiere instalar nada: Claude sí puede crear y editar archivos dentro de `.claude` (lo comprobamos). Ejemplo: «En la regla de ortografía, agrega que uses comillas latinas».
+**1. Pedírselo a Claude.** No requiere instalar nada: Claude sí puede crear y editar archivos dentro de `.claude` (lo comprobamos). Ejemplo: «En la regla de ortografía, agrega que uses comillas latinas». Según la documentación (no lo probamos), en los modos de permiso que preguntan, Manual y Accept edits, cada edición dentro de `.claude` te pide permiso (en Accept edits, aunque las demás ediciones no lo pidan).
 
 **2. Mostrarlo en el Explorador y abrirlo con el Bloc de notas.** En el panel de archivos, haz clic derecho sobre el archivo y elige la opción para mostrarlo en el Explorador (en la documentación, *Show in Explorer*; puede aparecer traducida). Se abre la carpeta en el Explorador de Windows. Ahí, clic derecho sobre el archivo → **Abrir con** → **Bloc de notas**. Editas, guardas con Ctrl + S y listo. Este camino viene de la documentación; no lo probamos de punta a punta. En macOS la opción equivalente se llama, según la documentación, *Show in Finder*; tampoco la probamos.
 
@@ -27,7 +27,7 @@ Lo comprobamos en una laptop con Windows: el panel de archivos muestra la carpet
 
 ## Qué editor conviene y cómo se instala
 
-Recomendamos **Visual Studio Code** (VS Code): es gratuito, funciona en Windows y macOS, la documentación lo nombra para el menú «Abrir en», se puede poner en español y muestra los `.md` con formato (Ctrl + Mayúsculas + V). Su defecto es que trae muchísimas funciones que no vas a usar: ignóralas, igual que las invitaciones a instalar extensiones.
+Recomendamos **Visual Studio Code** (VS Code): es gratuito, funciona en Windows y macOS, la documentación lo nombra para el menú «Abrir en», se puede poner en español y muestra los `.md` con formato (Ctrl + Mayúsculas + V). Además tiene una extensión oficial de Claude Code, para trabajar con Claude dentro del mismo editor; no hace falta para este paquete, pero vale la pena cuando ya te sientas en confianza: https://code.claude.com/docs/en/vs-code. Su defecto es que trae muchísimas funciones que no vas a usar: ignóralas, igual que las invitaciones a instalar otras extensiones.
 
 Cómo instalarlo:
 
@@ -40,11 +40,11 @@ En Windows, una opción más ligera es Notepad++ (https://notepad-plus-plus.org/
 
 ## Mover tu forma de trabajar a `.claude/rules/` (si lo prefieres)
 
-Con un editor instalado ya no dependes del panel, y puedes, si quieres, mover tu contenido de `mi-forma-de-trabajar/` a `.claude/rules/`, el lugar donde Claude Code espera las reglas de una carpeta. Para Claude da lo mismo: los archivos de `.claude/rules/` se cargan solos al empezar cada sesión, y los de `mi-forma-de-trabajar/` se cargan porque tu `CLAUDE.md` los importa con líneas que empiezan con `@`. La diferencia es para ti: dónde te resulta más cómodo editarlos. Si no tienes editor, quédate como estás. Si en la entrevista inicial ya elegiste `.claude/rules/`, esto ya está hecho.
+Con un editor instalado ya no dependes del panel, y puedes, si quieres, mover `sobre-mi.md` y `como-hablarme.md` de `mi-forma-de-trabajar/` a `.claude/rules/`, el lugar donde Claude Code espera las reglas de una carpeta. Para Claude da lo mismo: los archivos de `.claude/rules/` se cargan solos al empezar cada sesión, y los de `mi-forma-de-trabajar/` se cargan porque tu `CLAUDE.md` los importa con líneas que empiezan con `@`. La diferencia es para ti: dónde te resulta más cómodo editarlos. `correcciones.md` se queda siempre en `mi-forma-de-trabajar/`: Claude escribe en él a menudo, y así lo sigues editando en el panel sin depender del editor. Si no tienes editor, quédate como estás. Si en la entrevista inicial ya tenías editor (o lo instalaste entonces), esto ya está hecho.
 
 Si decides moverlo, pídeselo a Claude así:
 
-> Quiero pasar mi forma de trabajar a `.claude/rules/`. Mueve los archivos de `mi-forma-de-trabajar/` a `.claude/rules/`, quita del `CLAUDE.md` las líneas con `@` que los importaban y actualiza cualquier instrucción que diga dónde anotar mis correcciones. Muéstrame cómo quedó todo antes de borrar la carpeta vieja.
+> Quiero pasar mi forma de trabajar a `.claude/rules/`. Mueve ahí `sobre-mi.md` y `como-hablarme.md` de `mi-forma-de-trabajar/`, deja `correcciones.md` donde está, quita del `CLAUDE.md` las dos líneas con `@` que importaban los archivos movidos y actualiza cualquier instrucción que los mencione. Muéstrame cómo quedó todo.
 
 Después abre una sesión nueva y pregúntale: «¿Qué reglas cargaste al empezar esta sesión?». Así confirmas que no se perdió nada.
 
