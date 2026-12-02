@@ -26,7 +26,7 @@ Las reglas que siguen las fue escribiendo Ricardo, quien preparó este paquete, 
 
 ## Cómo decírselo en tu `CLAUDE.md`
 
-Para que Claude las lea en cada sesión, van donde guardas tu forma de trabajar (tema 2). Un texto listo para usar y cambiar a tu gusto:
+El `CLAUDE.md` de este paquete ya trae una versión corta de estas reglas, en su sección «Quién decide qué»: no hace falta pegar nada para que funcionen. Lo que sigue es una versión más completa, por si quieres revisar la tuya, cambiarla o ampliarla; si la usas, que sustituya a la que ya tienes, para no decir lo mismo dos veces:
 
 ```markdown
 ## Quién decide qué
@@ -41,7 +41,7 @@ Para que Claude las lea en cada sesión, van donde guardas tu forma de trabajar 
 
 ## Pruébalo ahora
 
-Escríbele a Claude: «Lee el tema 3 del temario. Ayúdame a llenar mi terreno reservado: hazme preguntas, una por una, sobre qué decisiones de mi trabajo nunca quiero que tomes solo. Luego agrega las reglas a mi forma de trabajar y enséñame cómo quedaron».
+Escríbele a Claude: «Lee el tema 3 del temario. Ayúdame a llenar mi terreno reservado: hazme preguntas, una por una, sobre qué decisiones de mi trabajo nunca quiero que tomes solo. Luego revisa las reglas de "Quién decide qué" que ya tengo, ajústalas con lo que te dije sin repetir ninguna y enséñame cómo quedaron».
 
 Después ponlo a prueba: pídele algo que tenga dos maneras razonables de hacerse y fíjate si te pregunta.
 

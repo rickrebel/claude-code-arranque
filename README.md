@@ -86,3 +86,7 @@ Lo que el panel no deja editar es lo que está dentro de una carpeta llamada `.c
 - **Quieres volver a empezar.** Baja el ZIP otra vez y descomprímelo en otro lugar.
 
 El botón «Deshacer» funciona con lo que Claude edita, pero no es un historial de versiones de tu carpeta. Para eso existe git, que la entrevista te ofrece instalar y que explica el tema 4.
+
+## Licencia
+
+Este paquete está en el dominio público (licencia [CC0 1.0](LICENSE)): puedes copiarlo, cambiarlo y compartirlo como quieras, sin pedir permiso ni dar crédito.
