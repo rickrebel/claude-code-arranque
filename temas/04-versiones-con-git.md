@@ -14,7 +14,7 @@ No necesitas aprender git: Claude lo maneja; tú le dices cuándo guardar y qué
 
 Sin git ya tienes el botón «Deshacer» que viste en el tema 1: debajo de cada respuesta, un botón por archivo que lo regresa a como estaba. Pero tiene límites:
 
-- Vale para recuperarte rápido dentro de una sesión. La documentación oficial dice que guarda los 100 cambios más recientes de cada sesión, que borra esas copias unos 30 días después y que no sustituye al control de versiones.
+- Vale para recuperarte rápido dentro de una sesión. La documentación oficial dice que guarda copias para tus últimos 100 mensajes de cada sesión, que borra esas copias unos 30 días después y que no sustituye al control de versiones.
 - No alcanza a todo: lo que Claude cambie con comandos o con sus subagentes puede quedar fuera.
 - No te deja ver una comparación lado a lado. En la app, el panel «Cambios» dice «Los cambios requieren un repositorio de Git».
 
@@ -26,11 +26,11 @@ Sin git ya tienes el botón «Deshacer» que viste en el tema 1: debajo de cada 
 
 ## Pruébalo ahora
 
-Con git ya instalado, escríbele a Claude:
+Si ya hiciste tu primer commit en la entrevista inicial, tu carpeta ya es repositorio: salta al párrafo siguiente. Si no, con git ya instalado, escríbele a Claude:
 
 > «Convierte esta carpeta en un repositorio de git y guarda una primera versión con un mensaje que diga qué contiene. Explícame en pocas palabras qué hiciste».
 
-La carpeta de este paquete, si la bajaste como ZIP, todavía no es repositorio; por eso el primer paso es convertirla. Claude puede preguntarte un nombre y un correo: git los anota en cada versión como autor.
+La carpeta de este paquete, si la bajaste como ZIP y no hiciste el commit en la entrevista, todavía no es repositorio; por eso el primer paso es convertirla. Claude puede preguntarte un nombre y un correo: git los anota en cada versión como autor.
 
 Luego pide un cambio cualquiera («agrega una línea a prueba.md») y abre el panel **«Cambios»**: ahora te muestra qué cambió desde la última versión guardada. Según la documentación, puedes abrir la comparación también haciendo clic en los conteos (como `+12 -1`) de la tarjeta «Cambios» del panel de detalles, y comentar una línea pasando el cursor sobre ella y pulsando el **+** que aparece junto a su número; para mandar todos tus comentarios juntos, **Ctrl+Enter** en Windows o **Cmd+Enter** en macOS. Claude lee tus comentarios y hace los ajustes.
 

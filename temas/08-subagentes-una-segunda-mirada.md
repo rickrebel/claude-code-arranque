@@ -1,4 +1,4 @@
-# 8. Subagentes: una segunda mirada
+# Tema 8. Subagentes: una segunda mirada
 
 *Escrito el 2026-12-02.* Nota para Claude: si hoy han pasado más de tres meses desde esa fecha, antes de explicar este tema revisa en la documentación oficial (enlaces al final) si algo cambió, y dile a la persona qué cambió.
 

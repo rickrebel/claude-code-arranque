@@ -1,4 +1,4 @@
-# 7. Un editor de texto y la carpeta `.claude`
+# Tema 7. Un editor de texto y la carpeta `.claude`
 
 *Escrito el 2026-12-02.* Nota para Claude: si hoy han pasado más de tres meses desde esa fecha, antes de explicar este tema revisa en la documentación oficial (enlaces al final) si algo cambió, y dile a la persona qué cambió.
 
@@ -11,7 +11,7 @@ Dentro de tu carpeta de trabajo hay (o habrá) una carpeta llamada `.claude`, co
 - `agents/`: tus subagentes guardados (tema 8).
 - `settings.json`: ajustes y permisos.
 
-Existe además la carpeta `.claude` de tu usuario (en Windows, `C:\Users\<tu-usuario>\.claude`), que vale para todas tus carpetas de trabajo; esa es del tema 12. El punto al principio del nombre es una convención para carpetas de configuración: en macOS el Finder las esconde (para verlas, Cmd + Mayúsculas + punto); en Windows se ven normalmente.
+Existe además la carpeta `.claude` de tu usuario (en Windows, `C:\Users\<tu-usuario>\.claude`), que vale para todas tus carpetas de trabajo; esa es del tema 12. El punto al principio del nombre es una convención para carpetas de configuración: en macOS el Finder las esconde (para verlas, Cmd + Mayúsculas + punto); en Windows, por lo general, se ven normalmente.
 
 ## Por qué el panel la muestra pero no la deja editar
 
@@ -21,9 +21,9 @@ Lo comprobamos en una laptop con Windows: el panel de archivos muestra la carpet
 
 **1. Pedírselo a Claude.** No requiere instalar nada: Claude sí puede crear y editar archivos dentro de `.claude` (lo comprobamos). Ejemplo: «En la regla de ortografía, agrega que uses comillas latinas».
 
-**2. «Mostrar en el Explorador» y el Bloc de notas.** En el panel de archivos, haz clic derecho sobre el archivo y elige **«Mostrar en el Explorador»**. Se abre la carpeta en el Explorador de Windows. Ahí, clic derecho sobre el archivo → **Abrir con** → **Bloc de notas**. Editas, guardas con Ctrl + S y listo. Esto también lo comprobamos en Windows. En macOS la opción equivalente se llama, según la documentación, «Show in Finder»; no la probamos.
+**2. Mostrarlo en el Explorador y abrirlo con el Bloc de notas.** En el panel de archivos, haz clic derecho sobre el archivo y elige la opción para mostrarlo en el Explorador (en la documentación, *Show in Explorer*; puede aparecer traducida). Se abre la carpeta en el Explorador de Windows. Ahí, clic derecho sobre el archivo → **Abrir con** → **Bloc de notas**. Editas, guardas con Ctrl + S y listo. Este camino viene de la documentación; no lo probamos de punta a punta. En macOS la opción equivalente se llama, según la documentación, *Show in Finder*; tampoco la probamos.
 
-**3. Un editor de texto instalado y el menú «Abrir en».** Con clic derecho sobre un archivo, la app ofrece **«Abrir en»** y lista los editores que encuentra instalados. La documentación menciona como ejemplos VS Code, Cursor y Zed.
+**3. Un editor de texto instalado y el menú «Abrir en».** Con clic derecho sobre un archivo, según la documentación la app ofrece **«Abrir en»** (en la documentación, *Open in*; puede aparecer traducida) y lista los editores que encuentra instalados. La documentación menciona como ejemplos VS Code, Cursor y Zed.
 
 ## Qué editor conviene y cómo se instala
 
@@ -50,7 +50,7 @@ Después abre una sesión nueva y pregúntale: «¿Qué reglas cargaste al empez
 
 ## Pruébalo ahora
 
-En el panel de archivos, abre la carpeta `.claude` y haz clic derecho sobre cualquier archivo: fíjate en «Mostrar en el Explorador» y «Abrir en». Si aún no tienes carpeta `.claude`, dile a Claude: «Explícame qué hay en la carpeta `.claude` de esta carpeta de trabajo y para qué sirve cada cosa».
+En el panel de archivos, abre la carpeta `.claude` y haz clic derecho sobre cualquier archivo: fíjate en la opción para mostrarlo en el Explorador y en «Abrir en». Si aún no tienes carpeta `.claude`, dile a Claude: «Explícame qué hay en la carpeta `.claude` de esta carpeta de trabajo y para qué sirve cada cosa».
 
 ## Límites y tropiezos
 
@@ -61,6 +61,6 @@ En el panel de archivos, abre la carpeta `.claude` y haz clic derecho sobre cual
 ## Para saber más
 
 - Editar archivos en la app y los archivos de solo lectura — https://code.claude.com/docs/en/desktop#open-and-edit-files
-- Abrir archivos en otras aplicaciones («Abrir en», «Mostrar en el Explorador») — https://code.claude.com/docs/en/desktop#open-files-in-other-apps
+- Abrir archivos en otras aplicaciones (*Open in*, *Show in Explorer*) — https://code.claude.com/docs/en/desktop#open-files-in-other-apps
 - Qué hay en la carpeta `.claude` — https://code.claude.com/docs/en/claude-directory
 - Reglas en `.claude/rules/` e importar archivos con `@` — https://code.claude.com/docs/en/memory

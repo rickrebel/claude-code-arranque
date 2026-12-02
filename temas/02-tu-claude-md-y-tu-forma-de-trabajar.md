@@ -26,8 +26,8 @@ Algunos detalles que da la documentación oficial:
 Tienes tres caminos:
 
 1. **Pedírselo a Claude.** «Agrega a mi forma de trabajar que prefiero respuestas cortas». Es el más cómodo y funciona para cualquier archivo.
-2. **A mano, en el panel de archivos.** Abre el panel de archivos de la sesión, haz clic en `CLAUDE.md` o en un archivo de `mi-forma-de-trabajar/` y escribe. Por defecto, lo que escribes se guarda solo. En nuestra prueba en Windows, el panel dejó editar a mano el `CLAUDE.md` de la raíz y cualquier archivo fuera de la carpeta `.claude`; los archivos dentro de `.claude` no se pueden editar desde ahí (el tema 7 explica cómo).
-3. **La tarjeta «Instructions».** En el panel de detalles de la sesión, a un lado del chat, la tarjeta «Instructions» muestra y edita el `CLAUDE.md` de la carpeta. Junto a ella está «Memory», que muestra la memoria automática (tema 5). La documentación dice que requieren una versión reciente de la app; si no las ves, actualízala.
+2. **A mano, en el panel de archivos.** Abre el panel de archivos de la sesión, haz clic en `CLAUDE.md` o en un archivo de `mi-forma-de-trabajar/` y escribe. Por defecto, lo que escribes se guarda solo. En nuestra prueba en Windows, el panel dejó editar a mano el `CLAUDE.md` de la raíz y un archivo de una subcarpeta normal, fuera de `.claude`; los archivos dentro de `.claude` no se pudieron editar desde ahí (el tema 7 explica cómo).
+3. **La tarjeta «Instructions».** Según la documentación (no la comprobamos en nuestra prueba), en el panel de detalles de la sesión, a un lado del chat, la tarjeta «Instructions» (puede aparecer traducida) muestra y edita el `CLAUDE.md` de la carpeta. Junto a ella está «Memory» (también puede aparecer traducida), que muestra la memoria automática (tema 5). La documentación dice que requieren una versión reciente de la app; si no las ves, actualízala.
 
 Un cambio que haces a mano entra con seguridad en la siguiente sesión que abras, porque el archivo se lee al empezar. Si quieres que la sesión actual lo tome en cuenta, díselo: «Acabo de cambiar mi CLAUDE.md, vuelve a leerlo».
 

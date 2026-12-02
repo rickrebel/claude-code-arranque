@@ -52,6 +52,6 @@ Y en una conversación de otro día, prueba la memoria:
 
 ## Para saber más
 
-- Cómo recuerda Claude entre sesiones (`CLAUDE.md` y memoria automática): https://code.claude.com/docs/en/memory.md
-- Skills, para convertir tu formato de minuta en un comando: https://code.claude.com/docs/en/skills.md
-- Panel de archivos de la pestaña Code: https://code.claude.com/docs/en/desktop.md#open-and-edit-files
+- Cómo recuerda Claude entre sesiones (`CLAUDE.md` y memoria automática): https://code.claude.com/docs/en/memory
+- Skills, para convertir tu formato de minuta en un comando: https://code.claude.com/docs/en/skills
+- Panel de archivos de la pestaña Code: https://code.claude.com/docs/en/desktop#open-and-edit-files

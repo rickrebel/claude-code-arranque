@@ -18,7 +18,7 @@ Claude entra con **tus** permisos: si tú no puedes ver un archivo o un canal en
 
 ## Cómo se ve en la app
 
-Según la documentación oficial, en la pestaña Code se agregan desde el botón **+** que está junto a la caja de mensaje. El menú puede mostrar «Add connectors» o «Connectors → Browse connectors»; si no aparece ninguno de los dos, se llega desde **Customize** o **Plugins** en la barra lateral. Ahí se abre un directorio: eliges el servicio, lees qué puede hacer (cada conector tiene una página que dice si solo lee o también escribe), le das «Connect» y sigues los pasos de inicio de sesión del servicio, como cuando una aplicación te pide «Continuar con Google».
+Según la documentación oficial, en la pestaña Code se agregan desde el botón **+** que está junto a la caja de mensaje. El menú puede mostrar «Add connectors» o «Connectors → Browse connectors»; si no aparece ninguno de los dos, se llega desde **Customize** o **Plugins** en la barra lateral (todos estos nombres pueden aparecer traducidos). Ahí se abre un directorio: eliges el servicio, lees qué puede hacer (cada conector tiene una página que dice si solo lee o también escribe), le das «Connect» y sigues los pasos de inicio de sesión del servicio, como cuando una aplicación te pide «Continuar con Google».
 
 Para ver, desconectar o revisar los permisos de un conector: **Customize → Connectors**. Lo que conectes ahí vale también para el chat normal de Claude y para Cowork (tema 12), porque se guarda en tu cuenta, no en tu carpeta.
 
@@ -36,7 +36,7 @@ Después pregúntale: «¿Qué conectores tengo activos en esta sesión y qué p
 
 **Confirmar antes de enviar o borrar.** Un conector puede tener permiso de escritura: mandar correos, crear o mover eventos, editar o mandar a la papelera documentos. Esas acciones no tienen botón «Deshacer» dentro de la app: un correo enviado ya se fue. Dos protecciones sencillas:
 
-1. Pídele a Claude que lo deje escrito en tu `CLAUDE.md` (tema 2): «Agrega a mis instrucciones: nunca envíes, borres ni modifiques nada en mi correo, calendario o documentos en línea sin mostrarme antes exactamente qué vas a hacer y esperar mi sí». Una instrucción así funciona casi siempre, pero no es una garantía; el tema 11 explica la diferencia.
+1. Tu `CLAUDE.md` (tema 2) ya le dice a Claude que no envíe, publique ni comparta nada fuera de tu carpeta sin preguntarte. Si quieres, pídele que lo haga más específico para tus conectores, sin repetirlo en otro lado: «En mi `CLAUDE.md`, ajusta la regla de no enviar nada sin preguntar para que diga también que no borre ni modifique nada en mi correo, calendario o documentos en línea sin mostrarme antes exactamente qué va a hacer y esperar mi sí». Una instrucción así funciona casi siempre, pero no es una garantía; el tema 11 explica la diferencia.
 2. Prefiere los borradores: «redacta el correo como borrador» en lugar de «envíalo».
 
 En la pestaña Code, las herramientas de un conector pasan por los mismos permisos de la sesión que cualquier otra acción (tema 1 y tema 3): según el modo de permisos que tengas, Claude te pedirá autorización antes de usarlas. Lee esa petición antes de aprobarla.
@@ -51,8 +51,8 @@ En la pestaña Code, las herramientas de un conector pasan por los mismos permis
 
 ## Para saber más
 
-- Conectores en la app de escritorio (pestaña Code): https://code.claude.com/docs/en/desktop.md#connect-external-tools
+- Conectores en la app de escritorio (pestaña Code): https://code.claude.com/docs/en/desktop#connect-external-tools
 - Cómo usar conectores, permisos y privacidad (centro de ayuda): https://support.claude.com/en/articles/11176164
-- Qué es MCP y riesgos de seguridad: https://code.claude.com/docs/en/mcp.md
-- Protección contra *prompt injection*: https://code.claude.com/docs/en/security.md
+- Qué es MCP y riesgos de seguridad: https://code.claude.com/docs/en/mcp
+- Protección contra *prompt injection*: https://code.claude.com/docs/en/security
 - Directorio de conectores: https://claude.ai/directory

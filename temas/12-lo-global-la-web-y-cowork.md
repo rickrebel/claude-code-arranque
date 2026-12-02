@@ -35,7 +35,7 @@ Cuándo te sirve: para tareas largas que quieres dejar corriendo, o para trabaja
 Cowork es otro modo de la app de Claude (también en la web y el celular) pensado para encargarle tareas largas, como armar una presentación con unos datos. Anthropic está fusionando Cowork con el chat normal, así que puede que en tu app ya no aparezca con ese nombre.
 
 - **Corre en servidores de Anthropic.** Desde el 6 de octubre de 2026, en los planes Pro, Max y Ultra, las tareas nuevas de Cowork corren en la nube y no hay forma de cambiarlo. Tus carpetas se quedan en tu computadora: Cowork solo alcanza las que conectas, a través de la app de escritorio y mientras está abierta, y baja una copia de cada archivo que necesita.
-- **Tiene su propio mecanismo de skills.** Skills, plugins y conectores se administran desde **Customize** en la barra lateral y se guardan en tu cuenta. No lee tu carpeta `.claude` global: si un skill tuyo vive solo ahí, para usarlo en Cowork tienes que agregarlo en Customize.
+- **Tiene su propio mecanismo de skills.** Skills, plugins y conectores se administran desde **Customize** (puede aparecer traducido) en la barra lateral y se guardan en tu cuenta. No lee tu carpeta `.claude` global: si un skill tuyo vive solo ahí, para usarlo en Cowork tienes que agregarlo en Customize.
 - **No hace `git push`**, es decir, no puede subir tus cambios a GitHub; solo puede bajar.
 - No se pudo confirmar si Cowork lee el `CLAUDE.md` de una carpeta conectada: la documentación oficial se contradice.
 
@@ -46,7 +46,7 @@ Lo que sí comparten las tres superficies son los **conectores** (tema 9): se gu
 | | Pestaña Code | Web (`claude.ai/code`) | Cowork |
 |---|---|---|---|
 | Dónde corre | Tu computadora | La nube | La nube |
-| Qué lee de tu harness | Todo: tu carpeta y tu `.claude` global | Solo lo que está en el repositorio de GitHub | Lo que configures en Customize |
+| Qué lee de tu configuración | Todo: tu carpeta y tu `.claude` global | Solo lo que está en el repositorio de GitHub | Lo que configures en Customize |
 | Necesita GitHub | No | Sí | No |
 
 Tu harness (todo lo que configura cómo trabaja Claude contigo) está pensado para la pestaña Code; para llevarlo a la web, el camino es subir tu carpeta a GitHub (tema 4).
@@ -57,10 +57,10 @@ Tu harness (todo lo que configura cómo trabaja Claude contigo) está pensado pa
 
 ## Para saber más
 
-- Qué hay en la carpeta `.claude` de tu usuario y de tu proyecto: https://code.claude.com/docs/en/claude-directory.md
-- `CLAUDE.md` global, reglas de usuario y orden de carga: https://code.claude.com/docs/en/memory.md
-- Claude Code en la nube (qué carga y qué no): https://code.claude.com/docs/en/claude-code-on-the-web.md y https://code.claude.com/docs/en/cloud-environments.md
-- Cowork: https://claude.com/docs/cowork/overview.md
+- Qué hay en la carpeta `.claude` de tu usuario y de tu proyecto: https://code.claude.com/docs/en/claude-directory
+- `CLAUDE.md` global, reglas de usuario y orden de carga: https://code.claude.com/docs/en/memory
+- Claude Code en la nube (qué carga y qué no): https://code.claude.com/docs/en/claude-code-on-the-web y https://code.claude.com/docs/en/cloud-environments
+- Cowork: https://claude.com/docs/cowork/overview
 - Cowork en la nube desde el 6 de octubre de 2026: https://support.claude.com/en/articles/15520349
-- Qué permite Cowork con GitHub: https://claude.com/docs/cowork/guide/network-access.md
-- Customize, skills y conectores en la app de escritorio: https://code.claude.com/docs/en/desktop.md#extend-claude-code
+- Qué permite Cowork con GitHub: https://claude.com/docs/cowork/guide/network-access
+- Customize, skills y conectores en la app de escritorio: https://code.claude.com/docs/en/desktop#extend-claude-code

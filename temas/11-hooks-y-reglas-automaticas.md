@@ -50,7 +50,7 @@ Lo que sí se comprobó en una laptop con Windows sin Git: un hook de proyecto d
 
 ## Para saber más
 
-- Guía de hooks (con ejemplos): https://code.claude.com/docs/en/hooks-guide.md
-- Referencia completa de hooks, incluido Windows sin Git Bash: https://code.claude.com/docs/en/hooks.md
-- `CLAUDE.md`, `.claude/rules/` y reglas limitadas por `paths`: https://code.claude.com/docs/en/memory.md
-- Qué va en cada archivo de la carpeta `.claude`: https://code.claude.com/docs/en/claude-directory.md
+- Guía de hooks (con ejemplos): https://code.claude.com/docs/en/hooks-guide
+- Referencia completa de hooks, incluido Windows sin Git Bash: https://code.claude.com/docs/en/hooks
+- `CLAUDE.md`, `.claude/rules/` y reglas limitadas por `paths`: https://code.claude.com/docs/en/memory
+- Qué va en cada archivo de la carpeta `.claude`: https://code.claude.com/docs/en/claude-directory

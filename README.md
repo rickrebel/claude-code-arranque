@@ -4,7 +4,7 @@ Esta carpeta es un punto de partida para trabajar con Claude Code sin saber prog
 
 No necesitas usar la terminal (esa ventana negra donde se escriben comandos), ni programar, ni instalar nada más que la app.
 
-Preparado para la charla «Claude Code para no programadores» de Bandatos, el 2 de diciembre de 2026. Los pasos de Windows se probaron ese día en Windows 11; los de macOS todavía no se han probado.
+Preparado para la charla «Claude Code para no programadores» de Bandatos, el 2 de diciembre de 2026. La app se probó ese día en una laptop con Windows 11; este instructivo y la entrevista todavía no se han seguido de punta a punta, y nada de macOS se ha probado.
 
 ## Qué necesitas
 
@@ -54,7 +54,7 @@ y presiona Enter. Claude te hará preguntas de una en una, en dos partes: cómo 
 
 ### Cada vez que vuelvas
 
-Abre la app, entra a **Code** y empieza una sesión nueva con la misma carpeta. Tus conversaciones anteriores quedan en la barra lateral, por si quieres retomar alguna.
+Abre la app, entra a **Code** y empieza una sesión nueva con la misma carpeta; es lo normal. Tus conversaciones anteriores quedan en la barra lateral, por si quieres retomar alguna. Si dejaste la entrevista a medias, escribe «Sigamos con la entrevista», sea en una sesión nueva o en la anterior.
 
 ## Qué hay en la carpeta
 
@@ -71,13 +71,13 @@ Todo es tuyo: puedes cambiar cualquier archivo. Tu trabajo también va aquí, en
 
 ## Editar a mano
 
-Cuando Claude menciona un archivo, haz clic en su nombre y se abre en el panel de archivos de la app, donde puedes editarlo; los cambios se guardan solos. Así puedes editar `CLAUDE.md`, `mi-forma-de-trabajar/`, `TEMARIO.md` y cualquier archivo tuyo. Para `CLAUDE.md` hay además una tarjeta **Instructions** en el panel de detalles de la sesión.
+Cuando Claude menciona un archivo, haz clic en su nombre y se abre en el panel de archivos de la app, donde puedes editarlo; los cambios se guardan solos. Así puedes editar `CLAUDE.md`, `mi-forma-de-trabajar/`, `TEMARIO.md` y cualquier archivo tuyo. Para `CLAUDE.md`, la documentación describe además una tarjeta **Instructions** (puede aparecer traducida) en el panel de detalles de la sesión; requiere una versión reciente de la app y no la comprobamos en nuestra prueba.
 
 Lo que el panel no deja editar es lo que está dentro de una carpeta llamada `.claude` (verás el aviso «Este archivo no se puede editar aquí»). Para eso tienes tres salidas:
 
 - Pedirle a Claude que haga el cambio.
-- Hacer clic derecho sobre el archivo, elegir **Mostrar en el Explorador** (en macOS, la opción equivalente con Finder) y abrirlo con el Bloc de notas o TextEdit.
-- Instalar un editor de texto y usar la opción **Abrir en** del mismo menú. La entrevista y el tema 7 te cuentan más.
+- Hacer clic derecho sobre el archivo, elegir la opción para mostrarlo en el Explorador (en la documentación, *Show in Explorer*; en macOS, *Show in Finder*; puede aparecer traducida) y abrirlo con el Bloc de notas o TextEdit.
+- Instalar un editor de texto y usar la opción para abrirlo en otra aplicación del mismo menú (en la documentación, *Open in*; puede aparecer traducida). La entrevista y el tema 7 te cuentan más.
 
 ## Si algo sale mal
 

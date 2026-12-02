@@ -1,4 +1,4 @@
-# 5. Correcciones que se guardan y la memoria
+# Tema 5. Correcciones que se guardan y la memoria
 
 *Escrito el 2026-12-02.* Nota para Claude: si hoy han pasado más de tres meses desde esa fecha, antes de explicar este tema revisa en la documentación oficial (enlaces al final) si algo cambió, y dile a la persona qué cambió.
 
@@ -31,7 +31,7 @@ Una buena línea es corta: la fecha, qué pasó y qué esperabas. Lo que funcion
 
 `correcciones.md` aparece en el panel de archivos, dentro de `mi-forma-de-trabajar/`.
 
-La memoria automática no vive en tu carpeta de trabajo, sino en la carpeta `.claude` de tu usuario (en Windows, dentro de `C:\Users\<tu-usuario>\.claude\projects\`), y solo en esta computadora. Para verla, la documentación oficial describe la tarjeta **«Memory»** en el panel de detalles de la sesión, a un lado del chat, junto a «Instructions»: desde ahí se ve y se edita. Requiere una versión reciente de la app; si no la ves, busca actualizaciones (en Windows, Help > Check for Updates…; en macOS, Claude > Check for Updates…; en español los nombres pueden estar traducidos). En nuestra prueba no revisamos esa tarjeta: esto es lo documentado, no algo comprobado.
+La memoria automática no vive en tu carpeta de trabajo, sino en la carpeta `.claude` de tu usuario (en Windows, dentro de `C:\Users\<tu-usuario>\.claude\projects\`), y solo en esta computadora. Para verla, la documentación oficial describe la tarjeta **«Memory»** en el panel de detalles de la sesión, a un lado del chat, junto a «Instructions» (los dos nombres pueden aparecer traducidos): desde ahí se ve y se edita. Requiere una versión reciente de la app; si no la ves, busca actualizaciones (en Windows, Help > Check for Updates…; en macOS, Claude > Check for Updates…; en español los nombres pueden estar traducidos). En nuestra prueba no revisamos esa tarjeta: esto es lo documentado, no algo comprobado.
 
 Siempre te queda la vía más simple: preguntarle a Claude.
 
@@ -51,7 +51,7 @@ Tu archivo de correcciones es un historial: cuenta qué pasó, una vez cada vez.
 
 Así que el camino es: la corrección se anota; si se repite, se vuelve regla. La regla es corta y general («cuando cites un dato, di de qué archivo sale»), no la historia completa. La propone Claude, la decides tú:
 
-> Revisa mi archivo de correcciones. Si alguna se repite, propónme una regla corta para mi `CLAUDE.md` o para mi forma de trabajar, pero no la escribas hasta que te diga que sí.
+> Revisa mi archivo de correcciones. Si alguna se repite, proponme una regla corta para mi `CLAUDE.md` o para mi forma de trabajar, pero no la escribas hasta que te diga que sí.
 
 ## Límites y tropiezos
 

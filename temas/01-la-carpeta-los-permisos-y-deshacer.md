@@ -26,16 +26,18 @@ Después de cada respuesta en la que Claude cambió archivos aparece una línea 
 
 ## Pruébalo ahora
 
-1. Fíjate en qué modo estás. Si no estás en Manual, cámbialo a Manual.
+Funciona en el modo en que estés; no hace falta cambiarlo (solo en Plan Claude no crea archivos, así que para este ejercicio usa cualquier otro).
+
+1. Fíjate en qué modo estás.
 2. Escríbele a Claude: «Crea un archivo que se llame prueba.md con tres ideas para mi semana».
-3. Claude te va a pedir permiso. Acéptalo.
+3. Si estás en Manual, Claude te va a pedir permiso: acéptalo. En Accept edits o en Auto no aparece ningún aviso, porque en esos modos la app deja que Claude edite archivos sin preguntarte; es normal.
 4. Ahora escríbele: «Agrega una cuarta idea a prueba.md».
 5. Debajo de la respuesta, busca «Se modificaron…» y pulsa «Deshacer» en prueba.md. Abre el archivo: la cuarta idea ya no está.
 6. Si quieres, pídele: «Explícame qué modo de permiso me conviene para lo que hago». La documentación oficial sugiere empezar las tareas complejas en Plan.
 
 ## Límites y tropiezos
 
-- **«Deshacer» no es un historial.** La documentación dice que sirve para recuperarse rápido dentro de una sesión y que no sustituye al control de versiones. Guarda las copias de los 100 cambios más recientes de cada sesión y las borra unos 30 días después del último uso.
+- **«Deshacer» no es un historial.** La documentación dice que sirve para recuperarse rápido dentro de una sesión y que no sustituye al control de versiones. Guarda copias para tus últimos 100 mensajes de cada sesión (cada mensaje tuyo crea un punto de restauración) y las borra unos 30 días después del último uso.
 - **No alcanza a todo.** Cubre lo que Claude cambió con su herramienta de edición de archivos. Lo que Claude haga solo con un comando (mover, borrar o generar archivos así) puede quedar fuera, igual que lo que editen sus subagentes (asistentes auxiliares que verás en el tema 8). Si dudas, pregúntale: «¿Esto que hiciste se puede deshacer con el botón?».
 - **Puede pisar tus propios cambios.** Si tú editaste a mano un archivo que Claude también tocó, regresarlo a un punto anterior puede borrar lo que escribiste después. Haz una copia antes.
 - **Si el botón no está o no sirve**, pídeselo con palabras: «Regresa prueba.md a como estaba antes de tu último cambio». Claude sabe qué hizo en la conversación.

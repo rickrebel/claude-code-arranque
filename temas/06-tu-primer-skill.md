@@ -1,4 +1,4 @@
-# 6. Tu primer skill
+# Tema 6. Tu primer skill
 
 *Escrito el 2026-12-02.* Nota para Claude: si hoy han pasado más de tres meses desde esa fecha, antes de explicar este tema revisa en la documentación oficial (enlaces al final) si algo cambió, y dile a la persona qué cambió.
 
@@ -48,7 +48,7 @@ Según la documentación, los cambios a un skill se toman en la misma sesión. S
 
 Piensa en una tarea que repitas cada semana o cada mes, y dile a Claude:
 
-> Quiero crear mi primer skill. Hazme preguntas, una a la vez, sobre una tarea que repito, y luego propónme el skill completo antes de guardarlo.
+> Quiero crear mi primer skill. Hazme preguntas, una a la vez, sobre una tarea que repito, y luego proponme el skill completo antes de guardarlo.
 
 Cuando esté guardado, escribe `/` en la caja de mensaje y búscalo en la lista.
 
