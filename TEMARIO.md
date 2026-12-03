@@ -14,3 +14,9 @@ Esto no es un curso ni tiene orden obligatorio. Son temas que conviene ir conoci
 - [ ] **10. Notas, minutas y registros de reuniones.** Ordenar lo que sale de tus reuniones y conversaciones para no perderlo. [Leer](temas/10-notas-y-minutas.md)
 - [ ] **11. Hooks y reglas automáticas.** Reglas que la app cumple sola, sin depender de que Claude las recuerde. [Leer](temas/11-hooks-y-reglas-automaticas.md)
 - [ ] **12. Lo global, la web y Cowork.** Configuración que vale para todas tus carpetas, y otras formas de usar Claude. [Leer](temas/12-lo-global-la-web-y-cowork.md)
+
+Temas avanzados, para cuando ya trabajas con Claude con soltura:
+
+- [ ] **13. Documentar decisiones, tareas y registros.** *Avanzado.* Un sistema de carpetas para que lo decidido y lo pendiente no se pierdan entre conversaciones, y para que un documento viejo no contradiga al vigente. [Leer](temas/13-documentar-decisiones-tareas-y-registros.md)
+- [ ] **14. El cierre de sesión y sus agentes.** *Avanzado.* Cómo terminar una sesión de trabajo sin perder nada: un agente que busca contradicciones, otro que deja el registro de lo hecho y lo decidido, y un crítico que revisa antes de guardar la versión. [Leer](temas/14-el-cierre-de-sesion-y-sus-agentes.md)
+- [ ] **15. Coordinador, delegados y modelos.** *Avanzado.* Que la conversación principal coordine y revise mientras otros agentes cargan el trabajo voluminoso, cómo encargarles bien y qué modelo conviene para cada cosa. [Leer](temas/15-coordinador-delegados-y-modelos.md)
